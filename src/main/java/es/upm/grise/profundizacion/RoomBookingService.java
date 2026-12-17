@@ -51,13 +51,14 @@ public class RoomBookingService {
 
         //nodo 7
         if (request.acceptsWaitingList()) {
-            //nodo 8
             waitingList.add(request.id(), request.timeSlot(), request.attendees());
-            //nodo 9
+            //nodo 8
             return BookingResult.WAITLISTED;
         }
-        //nodo 10
+        //nodo 9
         return BookingResult.UNAVAILABLE;
+
+        //nodo 10 = fin de programa
     }
 
     private void validate(BookingRequest request, List<Room> rooms) {
